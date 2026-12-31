@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://raw.githubusercontent.com/PAANMILE/1000-iptv/main/1000epg.xml" x-tvg-url="https://raw.githubusercontent.com/PAANMILE/1000-iptv/main/1000epg.xml"
 #EXTINF:-1 tvg-chno="3" tvg-id="ThaiPBS.th" tvg-name="Thai PBS" tvg-logo="https://raw.githubusercontent.com/PAANMILE/1000-iptv/main/logos/thaipbs.png" group-title="Digital TV",Thai PBS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15
 #EXTVLCOPT:http-referrer=https://thaipbs-mcx0wm.cdn.byteark.com/

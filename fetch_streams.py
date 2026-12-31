@@ -291,7 +291,8 @@ def run(force_update=False, driver=None):
     else:
         print("\n⚡ All channels are healthy. Skipping Safari stream fetch!")
 
-    m3u_lines = ['#EXTM3U']
+    EPG_URL = "https://raw.githubusercontent.com/PAANMILE/1000-iptv/main/1000epg.xml"
+    m3u_lines = [f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"']
     for ch in channels:
         name = ch["name"]
         stream_url = results.get(name)
