@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv generator-info-name="1000-iptv-EPG">
+<tv date="20261231192021 +0700" generator-info-name="1000-iptv-EPG">
   <channel id="ThaiPBS.th">
     <display-name lang="th">Thai PBS</display-name>
     <icon src="https://raw.githubusercontent.com/PAANMILE/1000-iptv/main/logos/thaipbs.png" />
@@ -12828,7 +12828,7 @@
     <icon src="https://kbsworldimage.kbs.co.kr/images/data_program/1525763392_small_400_225.jpg" />
   </programme>
   <programme start="20261231160000 +0700" stop="20261231170000 +0700" channel="KBSKorea.yt">
-    <title lang="en">Hometown Report [LIVE]</title>
+    <title lang="en">Hometown Report</title>
     <icon src="https://kbsworldimage.kbs.co.kr/images/data_program/1688536730_small_391_220.jpg" />
   </programme>
   <programme start="20261231170000 +0700" stop="20261231174000 +0700" channel="KBSKorea.yt">
@@ -12844,7 +12844,7 @@
     <icon src="https://kbsworldimage.kbs.co.kr/images/data_program/1790151157_480.jpg" />
   </programme>
   <programme start="20261231190000 +0700" stop="20261231200000 +0700" channel="KBSKorea.yt">
-    <title lang="en">KBS News 9 [LIVE]</title>
+    <title lang="en">KBS News 9 [LIVE] [LIVE]</title>
     <icon src="https://kbsworldimage.kbs.co.kr/images/data_program/1499919907_small_400_225.jpg" />
   </programme>
   <programme start="20261231200000 +0700" stop="20261231205000 +0700" channel="KBSKorea.yt">
@@ -13172,34 +13172,16 @@
     <icon src="https://kbsworldimage.kbs.co.kr/images/data_program/1688619635_391.jpg" />
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="DisneyChannel.yt">
-    <title lang="en">Disney Channel (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Channel (24/7 Live)</desc>
+    <title lang="en">🔴 LIVE 24/7! Stuck in the Middle Season 1 Full Episodes Livestream! | Disney Channel</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE 24/7! Stuck in the Middle Season 1 Full Episodes Livestream! | Disney Channel</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="DisneyChannel.yt">
-    <title lang="en">Disney Channel (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Channel (24/7 Live)</desc>
+    <title lang="en">🔴 LIVE 24/7! Stuck in the Middle Season 1 Full Episodes Livestream! | Disney Channel</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE 24/7! Stuck in the Middle Season 1 Full Episodes Livestream! | Disney Channel</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="DisneyChannel.yt">
-    <title lang="en">Disney Channel (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Channel (24/7 Live)</desc>
-  </programme>
-  <programme start="20261231160000 +0700" stop="20261231163000 +0700" channel="Boomerang.(Thai).th">
-    <title lang="th">Rat A Tat</title>
-  </programme>
-  <programme start="20261231163000 +0700" stop="20261231170000 +0700" channel="Boomerang.(Thai).th">
-    <title lang="th">Boonie Cubs S2</title>
-  </programme>
-  <programme start="20261231170000 +0700" stop="20261231173000 +0700" channel="Boomerang.(Thai).th">
-    <title lang="th">Teletubbies S2</title>
-  </programme>
-  <programme start="20261231173000 +0700" stop="20261231180000 +0700" channel="Boomerang.(Thai).th">
-    <title lang="th">Hello Jadoo S2</title>
-  </programme>
-  <programme start="20261231180000 +0700" stop="20261231183000 +0700" channel="Boomerang.(Thai).th">
-    <title lang="th">The Smurf</title>
-  </programme>
-  <programme start="20261231183000 +0700" stop="20261231190000 +0700" channel="Boomerang.(Thai).th">
-    <title lang="th">My Little Pony: Friendship Is Magic S2</title>
+    <title lang="en">🔴 LIVE 24/7! Stuck in the Middle Season 1 Full Episodes Livestream! | Disney Channel</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE 24/7! Stuck in the Middle Season 1 Full Episodes Livestream! | Disney Channel</desc>
   </programme>
   <programme start="20261231190000 +0700" stop="20261231193000 +0700" channel="Boomerang.(Thai).th">
     <title lang="th">Strawberry Shortcake S3</title>
@@ -13230,24 +13212,6 @@
   </programme>
   <programme start="20261231233000 +0700" stop="20270101000000 +0700" channel="Boomerang.(Thai).th">
     <title lang="th">Kreepy Bizarre Tales</title>
-  </programme>
-  <programme start="20261231160000 +0700" stop="20261231163000 +0700" channel="CartoonClub.th">
-    <title lang="th">บัดดี้ไฟท์ (ปี3) + Zombie Dumb</title>
-  </programme>
-  <programme start="20261231163000 +0700" stop="20261231170000 +0700" channel="CartoonClub.th">
-    <title lang="th">เบลย์เบลดเอ็กซ์ (ปี2) + Mushymon Days</title>
-  </programme>
-  <programme start="20261231170000 +0700" stop="20261231173000 +0700" channel="CartoonClub.th">
-    <title lang="th">โกจูเจอร์ + Bottleman</title>
-  </programme>
-  <programme start="20261231173000 +0700" stop="20261231180000 +0700" channel="CartoonClub.th">
-    <title lang="th">เบลย์เบลดเอ็กซ์ (ปี1) + Dinoman</title>
-  </programme>
-  <programme start="20261231180000 +0700" stop="20261231183000 +0700" channel="CartoonClub.th">
-    <title lang="th">นินจาฮาโตริ รีเทิร์น + Mushymon Days</title>
-  </programme>
-  <programme start="20261231183000 +0700" stop="20261231190000 +0700" channel="CartoonClub.th">
-    <title lang="th">โพโรโระ + Bottleman</title>
   </programme>
   <programme start="20261231190000 +0700" stop="20261231193000 +0700" channel="CartoonClub.th">
     <title lang="th">นินจาฮาโตริ รีเทิร์น + Zombie Dumb</title>
@@ -13280,165 +13244,165 @@
     <title lang="th">เบลย์เบลดเอ็กซ์ (ปี1) + Dinoman</title>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="DisneyChannelAnimation.yt">
-    <title lang="en">Disney Channel Animation (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Channel Animation (24/7 Live)</desc>
+    <title lang="en">🔴 LIVE! Phineas and Ferb Season 1 Full Episodes! |  Disney Channel  ​</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE! Phineas and Ferb Season 1 Full Episodes! |  Disney Channel  ​</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="DisneyChannelAnimation.yt">
-    <title lang="en">Disney Channel Animation (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Channel Animation (24/7 Live)</desc>
+    <title lang="en">🔴 LIVE! Phineas and Ferb Season 1 Full Episodes! |  Disney Channel  ​</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE! Phineas and Ferb Season 1 Full Episodes! |  Disney Channel  ​</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="DisneyChannelAnimation.yt">
-    <title lang="en">Disney Channel Animation (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Channel Animation (24/7 Live)</desc>
+    <title lang="en">🔴 LIVE! Phineas and Ferb Season 1 Full Episodes! |  Disney Channel  ​</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE! Phineas and Ferb Season 1 Full Episodes! |  Disney Channel  ​</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="DisneyKids.yt">
-    <title lang="en">Disney Kids (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Kids (24/7 Live)</desc>
+    <title lang="en">🔴 LIVE! Lilo &amp; Stitch: The Series 🌺🏝️🌊 | 24/7 Full Episodes</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE! Lilo &amp; Stitch: The Series 🌺🏝️🌊 | 24/7 Full Episodes</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="DisneyKids.yt">
-    <title lang="en">Disney Kids (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Kids (24/7 Live)</desc>
+    <title lang="en">🔴 LIVE! Lilo &amp; Stitch: The Series 🌺🏝️🌊 | 24/7 Full Episodes</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE! Lilo &amp; Stitch: The Series 🌺🏝️🌊 | 24/7 Full Episodes</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="DisneyKids.yt">
-    <title lang="en">Disney Kids (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Disney Kids (24/7 Live)</desc>
+    <title lang="en">🔴 LIVE! Lilo &amp; Stitch: The Series 🌺🏝️🌊 | 24/7 Full Episodes</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 LIVE! Lilo &amp; Stitch: The Series 🌺🏝️🌊 | 24/7 Full Episodes</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="MrBean.yt">
-    <title lang="en">Mr. Bean (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Mr. Bean (24/7 Live)</desc>
+    <title lang="en">Mr. Bean Cartoon S1 LIVE: Hilarious Trouble Starts Here!</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Mr. Bean Cartoon S1 LIVE: Hilarious Trouble Starts Here!</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="MrBean.yt">
-    <title lang="en">Mr. Bean (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Mr. Bean (24/7 Live)</desc>
+    <title lang="en">Mr. Bean Cartoon S1 LIVE: Hilarious Trouble Starts Here!</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Mr. Bean Cartoon S1 LIVE: Hilarious Trouble Starts Here!</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="MrBean.yt">
-    <title lang="en">Mr. Bean (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Mr. Bean (24/7 Live)</desc>
+    <title lang="en">Mr. Bean Cartoon S1 LIVE: Hilarious Trouble Starts Here!</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Mr. Bean Cartoon S1 LIVE: Hilarious Trouble Starts Here!</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="SpongeBob.yt">
-    <title lang="en">SpongeBob SquarePants (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: SpongeBob SquarePants (24/7 Live)</desc>
+    <title lang="en">🔴LIVE: Spongebob's FAMILY Marathon! 💞🧽 | SpongeBob</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴LIVE: Spongebob's FAMILY Marathon! 💞🧽 | SpongeBob</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="SpongeBob.yt">
-    <title lang="en">SpongeBob SquarePants (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: SpongeBob SquarePants (24/7 Live)</desc>
+    <title lang="en">🔴LIVE: Spongebob's FAMILY Marathon! 💞🧽 | SpongeBob</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴LIVE: Spongebob's FAMILY Marathon! 💞🧽 | SpongeBob</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="SpongeBob.yt">
-    <title lang="en">SpongeBob SquarePants (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: SpongeBob SquarePants (24/7 Live)</desc>
+    <title lang="en">🔴LIVE: Spongebob's FAMILY Marathon! 💞🧽 | SpongeBob</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴LIVE: Spongebob's FAMILY Marathon! 💞🧽 | SpongeBob</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="LoveNature.yt">
-    <title lang="en">Love Nature (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Love Nature (24/7 Live)</desc>
+    <title lang="en">🔴 24/7 LIVE: Wildlife &amp; Nature Documentaries | Love Nature</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 24/7 LIVE: Wildlife &amp; Nature Documentaries | Love Nature</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="LoveNature.yt">
-    <title lang="en">Love Nature (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Love Nature (24/7 Live)</desc>
+    <title lang="en">🔴 24/7 LIVE: Wildlife &amp; Nature Documentaries | Love Nature</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 24/7 LIVE: Wildlife &amp; Nature Documentaries | Love Nature</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="LoveNature.yt">
-    <title lang="en">Love Nature (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Love Nature (24/7 Live)</desc>
+    <title lang="en">🔴 24/7 LIVE: Wildlife &amp; Nature Documentaries | Love Nature</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔴 24/7 LIVE: Wildlife &amp; Nature Documentaries | Love Nature</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="NASA.yt">
-    <title lang="en">NASA (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: NASA (24/7 Live)</desc>
+    <title lang="en">Live High-Definition Views from the International Space Station (Official NASA Stream)</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Live High-Definition Views from the International Space Station (Official NASA Stream)</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="NASA.yt">
-    <title lang="en">NASA (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: NASA (24/7 Live)</desc>
+    <title lang="en">Live High-Definition Views from the International Space Station (Official NASA Stream)</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Live High-Definition Views from the International Space Station (Official NASA Stream)</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="NASA.yt">
-    <title lang="en">NASA (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: NASA (24/7 Live)</desc>
+    <title lang="en">Live High-Definition Views from the International Space Station (Official NASA Stream)</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Live High-Definition Views from the International Space Station (Official NASA Stream)</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="CNA.yt">
-    <title lang="en">CNA (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: CNA (24/7 Live)</desc>
+    <title lang="en">CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows</title>
+    <desc lang="en">YouTube 24/7 Live Stream: CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="CNA.yt">
-    <title lang="en">CNA (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: CNA (24/7 Live)</desc>
+    <title lang="en">CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows</title>
+    <desc lang="en">YouTube 24/7 Live Stream: CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="CNA.yt">
-    <title lang="en">CNA (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: CNA (24/7 Live)</desc>
+    <title lang="en">CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows</title>
+    <desc lang="en">YouTube 24/7 Live Stream: CNA 24/7 LIVE: Breaking news on Asia and award-winning documentaries and shows</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="DWNews.yt">
-    <title lang="en">DW News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: DW News (24/7 Live)</desc>
+    <title lang="en">DW News livestream | Headline news from around the world</title>
+    <desc lang="en">YouTube 24/7 Live Stream: DW News livestream | Headline news from around the world</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="DWNews.yt">
-    <title lang="en">DW News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: DW News (24/7 Live)</desc>
+    <title lang="en">DW News livestream | Headline news from around the world</title>
+    <desc lang="en">YouTube 24/7 Live Stream: DW News livestream | Headline news from around the world</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="DWNews.yt">
-    <title lang="en">DW News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: DW News (24/7 Live)</desc>
+    <title lang="en">DW News livestream | Headline news from around the world</title>
+    <desc lang="en">YouTube 24/7 Live Stream: DW News livestream | Headline news from around the world</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="FRANCE24.yt">
-    <title lang="en">FRANCE 24 (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: FRANCE 24 (24/7 Live)</desc>
+    <title lang="en">FRANCE 24 – EN DIRECT – Info et actualités internationales en continu 24h/24</title>
+    <desc lang="en">YouTube 24/7 Live Stream: FRANCE 24 – EN DIRECT – Info et actualités internationales en continu 24h/24</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="FRANCE24.yt">
-    <title lang="en">FRANCE 24 (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: FRANCE 24 (24/7 Live)</desc>
+    <title lang="en">FRANCE 24 – EN DIRECT – Info et actualités internationales en continu 24h/24</title>
+    <desc lang="en">YouTube 24/7 Live Stream: FRANCE 24 – EN DIRECT – Info et actualités internationales en continu 24h/24</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="FRANCE24.yt">
-    <title lang="en">FRANCE 24 (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: FRANCE 24 (24/7 Live)</desc>
+    <title lang="en">FRANCE 24 – EN DIRECT – Info et actualités internationales en continu 24h/24</title>
+    <desc lang="en">YouTube 24/7 Live Stream: FRANCE 24 – EN DIRECT – Info et actualités internationales en continu 24h/24</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="NBCNews.yt">
-    <title lang="en">NBC News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: NBC News (24/7 Live)</desc>
+    <title lang="en">LIVE: NBC News NOW - Dec. 31</title>
+    <desc lang="en">YouTube 24/7 Live Stream: LIVE: NBC News NOW - Dec. 31</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="NBCNews.yt">
-    <title lang="en">NBC News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: NBC News (24/7 Live)</desc>
+    <title lang="en">LIVE: NBC News NOW - Dec. 31</title>
+    <desc lang="en">YouTube 24/7 Live Stream: LIVE: NBC News NOW - Dec. 31</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="NBCNews.yt">
-    <title lang="en">NBC News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: NBC News (24/7 Live)</desc>
+    <title lang="en">LIVE: NBC News NOW - Dec. 31</title>
+    <desc lang="en">YouTube 24/7 Live Stream: LIVE: NBC News NOW - Dec. 31</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="SkyNews.yt">
-    <title lang="en">Sky News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Sky News (24/7 Live)</desc>
+    <title lang="en">Watch Sky News live</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Watch Sky News live</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="SkyNews.yt">
-    <title lang="en">Sky News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Sky News (24/7 Live)</desc>
+    <title lang="en">Watch Sky News live</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Watch Sky News live</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="SkyNews.yt">
-    <title lang="en">Sky News (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: Sky News (24/7 Live)</desc>
+    <title lang="en">Watch Sky News live</title>
+    <desc lang="en">YouTube 24/7 Live Stream: Watch Sky News live</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="FOBOSPLANET.yt">
-    <title lang="en">FOBOS PLANET (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: FOBOS PLANET (24/7 Live)</desc>
+    <title lang="en">🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="FOBOSPLANET.yt">
-    <title lang="en">FOBOS PLANET (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: FOBOS PLANET (24/7 Live)</desc>
+    <title lang="en">🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="FOBOSPLANET.yt">
-    <title lang="en">FOBOS PLANET (24/7 Live)</title>
-    <desc lang="en">YouTube 24/7 Live Stream: FOBOS PLANET (24/7 Live)</desc>
+    <title lang="en">🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026</title>
+    <desc lang="en">YouTube 24/7 Live Stream: 🔥 Cozy Fireplace 4K (LIVE 24/7). Fireplace with Crackling Fire Sounds. Christmas Fireplace 2026</desc>
   </programme>
   <programme start="20261231000000 +0700" stop="20270101000000 +0700" channel="1000milesTV.th">
-    <title lang="en">Private Boardcast</title>
+    <title lang="en">Private Broadcast</title>
     <sub-title lang="en">Content warning SEXUAL and NUDITY</sub-title>
     <desc lang="en">Content warning SEXUAL and NUDITY
 
 The author flagged this channel as showing sensitive content.</desc>
   </programme>
   <programme start="20270101000000 +0700" stop="20270102000000 +0700" channel="1000milesTV.th">
-    <title lang="en">Private Boardcast</title>
+    <title lang="en">Private Broadcast</title>
     <sub-title lang="en">Content warning SEXUAL and NUDITY</sub-title>
     <desc lang="en">Content warning SEXUAL and NUDITY
 
 The author flagged this channel as showing sensitive content.</desc>
   </programme>
   <programme start="20270102000000 +0700" stop="20270103000000 +0700" channel="1000milesTV.th">
-    <title lang="en">Private Boardcast</title>
+    <title lang="en">Private Broadcast</title>
     <sub-title lang="en">Content warning SEXUAL and NUDITY</sub-title>
     <desc lang="en">Content warning SEXUAL and NUDITY
 
