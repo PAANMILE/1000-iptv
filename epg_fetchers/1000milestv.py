@@ -17,7 +17,7 @@ def fetch(tvg_id, channel_name, logo_url="", epg_url=None):
             "channel": tvg_id
         })
         t_elem = ET.SubElement(p_elem, "title", {"lang": "en"})
-        t_elem.text = "Private Boardcast"
+        t_elem.text = "Private Broadcast"
 
         sub_elem = ET.SubElement(p_elem, "sub-title", {"lang": "en"})
         sub_elem.text = "Content warning SEXUAL and NUDITY"

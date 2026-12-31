@@ -254,6 +254,7 @@ def run(force_update=False, driver=None):
             if idx < len(yt_tasks):
                 time.sleep(0.5)
 
+    own_driver = False
     if safari_tasks:
         if driver is None:
             print(f"\n🌐 Launching Safari to update {len(safari_tasks)} channel(s)...")

@@ -1,7 +1,6 @@
 from datetime import datetime, timedelta, timezone
 import shutil
 import importlib
-import inspect
 import json
 import sys
 import time
@@ -25,30 +24,41 @@ def pad_display(text, width=26):
     return text + " " * max(0, width - vis_len)
 
 def is_epg_fresh():
+    """EPG ถือว่ายังใหม่ ถ้าสร้างไว้ไม่เกิน EPG_MAX_AGE_SECONDS (อ่านเวลาจาก <tv date="...">)
+    ใช้ mtime ของไฟล์ไม่ได้ เพราะ update_channels.command clone repo ใหม่ทุกครั้ง"""
     if not OUTPUT_EPG.exists() or OUTPUT_EPG.stat().st_size < 500:
         return False
     try:
-        tz_th = timezone(timedelta(hours=7))
-        now_th = datetime.now(tz_th)
-        check_until = now_th + timedelta(hours=2)
-        tree = ET.parse(OUTPUT_EPG)
-        root = tree.getroot()
-        # ตรวจสอบว่าช่องหลัก (เช่น 1000milesTV.th และ Boomerang) ยังมีรายการครอบคลุมเวลาปัจจุบัน + 2 ชม.
-        required_cids = {"1000milesTV.th", "Boomerang.(Thai).th", "CartoonClub.th"}
-        found_valid = set()
-        for prog in root.findall("programme"):
-            cid = prog.attrib.get("channel", "")
-            if cid not in required_cids:
-                continue
-            sp_str = (prog.attrib.get("stop") or "").strip()
-            if not sp_str:
-                continue
-            dt_stop = datetime.strptime(sp_str, "%Y%m%d%H%M%S %z")
-            if dt_stop >= check_until:
-                found_valid.add(cid)
-        return len(found_valid) == len(required_cids)
+        root = ET.parse(OUTPUT_EPG).getroot()
+        generated = datetime.strptime((root.attrib.get("date") or "").strip(), "%Y%m%d%H%M%S %z")
+        age = (datetime.now(timezone.utc) - generated).total_seconds()
+        return 0 <= age < EPG_MAX_AGE_SECONDS
     except Exception:
         return False
+
+def load_previous_epg():
+    """อ่าน EPG เดิม แยกตาม channel id → (channel element, [programmes]) ไว้ใช้แทนช่องที่ดึงใหม่ไม่สำเร็จ"""
+    previous = {}
+    if not OUTPUT_EPG.exists():
+        return previous
+    try:
+        root = ET.parse(OUTPUT_EPG).getroot()
+    except Exception:
+        return previous
+    for ch_elem in root.findall("channel"):
+        previous[ch_elem.get("id", "")] = [ch_elem, []]
+    for prog in root.findall("programme"):
+        cid = prog.get("channel", "")
+        previous.setdefault(cid, [None, []])[1].append(prog)
+    return previous
+
+def _epg_url_for(ch):
+    # ช่อง YouTube ไม่มี epg_url แยก → ใช้ลิงก์ช่องจาก url เพื่อดึงชื่อรายการที่กำลังไลฟ์
+    if ch.get("epg_url"):
+        return ch["epg_url"]
+    if ch.get("epg_fetcher") == "youtube_live":
+        return ch.get("url") or None
+    return None
 
 def _fetch_single_http_channel(idx, ch):
     name = ch["name"]
@@ -57,7 +67,7 @@ def _fetch_single_http_channel(idx, ch):
     logo_file = ch.get("logo", "")
     logo_url = f"{BASE_LOGO_URL}/{logo_file}" if logo_file else ""
     module = importlib.import_module(f"epg_fetchers.{fetcher_name}")
-    ch_elem, progs = module.fetch(tvg_id, name, logo_url)
+    ch_elem, progs = module.fetch(tvg_id, name, logo_url, epg_url=_epg_url_for(ch))
     return idx, ch_elem, progs
 
 def run(force_update=False, driver=None):
@@ -72,7 +82,7 @@ def run(force_update=False, driver=None):
     with open(CHANNELS_FILE, "r", encoding="utf-8") as f:
         channels = json.load(f)
 
-    print("📅 Fetching EPG schedules (Parallel 6 threads + Shared Safari)...")
+    print("📅 Fetching EPG schedules (Parallel 6 threads)...")
     http_tasks = []
     safari_tasks = []
 
@@ -84,8 +94,8 @@ def run(force_update=False, driver=None):
             print(f"⚠️  [SKIP]   {pad_display(name)} -> Missing tvg_id or epg_fetcher")
             continue
         module = importlib.import_module(f"epg_fetchers.{fetcher_name}")
-        sig = inspect.signature(module.fetch)
-        if "driver" in sig.parameters:
+        # เปิด Safari เฉพาะตัวดึงที่ประกาศ NEEDS_DRIVER = True ตัวที่เหลือรันพร้อมกันแบบ HTTP
+        if getattr(module, "NEEDS_DRIVER", False):
             safari_tasks.append((idx, ch, module))
         else:
             http_tasks.append((idx, ch))
@@ -122,7 +132,7 @@ def run(force_update=False, driver=None):
                 logo_file = ch.get("logo", "")
                 logo_url = f"{BASE_LOGO_URL}/{logo_file}" if logo_file else ""
                 try:
-                    ch_elem, progs = module.fetch(tvg_id, name, logo_url, driver=driver)
+                    ch_elem, progs = module.fetch(tvg_id, name, logo_url, driver=driver, epg_url=_epg_url_for(ch))
                     results_by_idx[idx] = (ch_elem, progs)
                     if progs:
                         print(f"🟢 [LOADED] {pad_display(name)} -> {len(progs)} programme(s) ({tvg_id})")
@@ -135,7 +145,26 @@ def run(force_update=False, driver=None):
                 driver.quit()
                 driver = None
 
-    out_root = ET.Element("tv", {"generator-info-name": "1000-iptv-EPG"})
+    # ช่องที่ดึงใหม่ไม่ได้ (error หรือว่าง) → ใช้รายการเดิมจากไฟล์เก่าแทน ผังรายการจะได้ไม่หาย
+    previous = load_previous_epg()
+    for idx, ch in enumerate(channels):
+        tvg_id = ch.get("tvg_id", "")
+        if not ch.get("epg_fetcher") or not tvg_id:
+            continue
+        ch_elem, progs = results_by_idx.get(idx, (None, []))
+        if progs:
+            continue
+        old_ch, old_progs = previous.get(tvg_id, (None, []))
+        old_progs = sanitize_channel_programmes(tvg_id, old_progs) if old_progs else []
+        if old_progs:
+            print(f"↩️  [REUSE]  {pad_display(ch['name'])} -> Keeping {len(old_progs)} previous programme(s)")
+            results_by_idx[idx] = (ch_elem if ch_elem is not None else old_ch, old_progs)
+
+    tz_th = timezone(timedelta(hours=7))
+    out_root = ET.Element("tv", {
+        "date": datetime.now(tz_th).strftime("%Y%m%d%H%M%S +0700"),
+        "generator-info-name": "1000-iptv-EPG",
+    })
     all_programmes = []
     channels_with_epg = 0
 
@@ -144,7 +173,7 @@ def run(force_update=False, driver=None):
         if ch_elem is not None:
             out_root.append(ch_elem)
         if progs:
-            progs = sanitize_channel_programmes(ch_elem.get("id", ""), progs)
+            progs = sanitize_channel_programmes(ch_elem.get("id", "") if ch_elem is not None else "", progs)
             all_programmes.extend(progs)
             channels_with_epg += 1
 
